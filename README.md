@@ -21,6 +21,10 @@ void function_name(i2c_inst_t *i2c_inst , uint8_t device_address){
 }
 ```
 
+# Rules
+Device regsiter will be defined in the `.c` file as a `static const DATATYPE`.
+
+
 ## TODO
 Add a sensor struct that all drivers follow to all passing of a single structure to funtion calls instead.
 
